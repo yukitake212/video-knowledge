@@ -2,8 +2,8 @@
 
 **特定の工程だけを外に出す先の候補。** 制作基盤の候補ではない。
 
-制作基盤の候補は別。現行が `platforms/magnific.md`、比較対象が
-`platforms/higgsfield.md` と `platforms/krea.md`。
+制作基盤の候補は別。現行が `platforms/higgsfield.md`（2026-11〜）、比較対象が
+`platforms/krea.md`。`platforms/magnific.md` は 2026-08〜10 の基盤。
 2系統目の決め方は OPERATIONS.md の「制作プラットフォームの選択」。
 
 **ここにあるのは、漫画原稿の調査中にWeb検索から出てきたもの。**

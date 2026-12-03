@@ -3,7 +3,7 @@
 2026-08-28 確認。**出所は OpenAI Cookbook の公式プロンプトガイド（2026-04-21）。実物確認済み。**
 自社では未検証。
 
-現行の制作基盤は `platforms/magnific.md`。Magnific 経由で使えるかは未確認。
+現行の制作基盤は `platforms/higgsfield.md`（2026-11〜）。Higgsfield のモデル一覧には GPT Image 2.5／2.6 がある（2026-11-23 / API スキーマ）。このファイルの GPT Image 2 との違いは未確認。
 
 ## モデルと使い分け
 

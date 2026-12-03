@@ -164,8 +164,9 @@ Google 公式が **「Nano Banana でキーフレームを作り、Veo でその
 
 ## 未確認
 
-- 自社で生成していない
-- Magnific / Higgsfield 経由で使えるか（Higgsfield は Nano Banana を統合していると
-  自社発表がある）
+- ~~自社で生成していない~~ → 2026-10〜11 に Higgsfield で Nano Banana Pro／2.1 を使った。
+  **顔写真から見本シートを作ると顔がずれた**、**2Dアニメ調の胸から上から全身図を作ると絵柄が変わった**
+  （→ `platforms/model-quirks.md`「画像生成」）
+- ~~Magnific / Higgsfield 経由で使えるか~~ → Higgsfield 経由で使える（参照14、〜4K。2026-11-23 / API スキーマ）
 - 電子透かしが実際にどう入るか、納品時に問題になるか
 - Vertex AI の公式ドキュメント本体は未読。**上記より細かい規則がある可能性が高い**
